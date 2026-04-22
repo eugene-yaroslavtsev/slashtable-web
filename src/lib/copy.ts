@@ -10,14 +10,14 @@
 export const HERO = {
   tooltipLabel: "Includes",
   tooltipItems: [
-    { label: "A Data Editor", desc: "insert, update, and delete rows visually" },
-    { label: "An SQL Editor", desc: "write and run queries with full results" },
-    { label: "A Graph Viewer", desc: "explore relationships visually" },
-    { label: "An MCP Server", desc: "safe AI access to live schema and data" },
+    { label: "A Data Editor", desc: "explore your data and navigate bidirectional foreign keys without losing context" },
+    { label: "An SQL Editor", desc: "equipped with transaction-level rollbacks to prevent postmortems" },
+    { label: "A Graph Viewer", desc: "expose the implicit relationships where production bugs hide" },
+    { label: "An MCP Server", desc: "your AI tools get read-only access to live schema and data, in-process" },
   ],
-  leader: "You aren\u2019t a database administrator. Use the right tool for the job.",
+  leader: "Explore first. Query when you\u2019re ready. Follow every foreign key in both directions without losing where you started.",
   ctaDownload: "Download for macOS",
-  ctaFeatures: "See features",
+  ctaFeatures: "Read the manual",
   availability: "macOS \u00b7 PostgreSQL (beta) \u00b7 MySQL (alpha)",
   screenshotAlt:
     "SlashTable main window showing a data table with foreign key relationships highlighted and breadcrumb navigation \u2014 dark mode left, light mode right",
